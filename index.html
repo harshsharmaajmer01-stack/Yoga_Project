@@ -4,157 +4,308 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="SereneSpace Yoga Training Portal">
-    <title>ScreneSpace Yoga</title>
+    <meta name="description" content="SereneSpace Yoga Training & Wellness Portal">
+    <title>SereneSpace Yoga — Mindful Movement Portal</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <!-- EmailJS Browser SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 
 <body>
-    <header><a class="logo" href="#home">◒ SereneSpace</a><button class="hamburger" aria-label="Open menu"
-            aria-expanded="false">☰</button>
-        <nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Programs</a><a
-                href="#gallery">Gallery</a><a href="#contact">Contact</a><label class="search"><span
-                    class="sr">Search</span><input id="search" type="search" placeholder="Search offerings…">⌕</label>
+    <header>
+        <a class="logo" href="#home">◒ SereneSpace</a>
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Programs</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#breathe">Breathe</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <label class="search">
+                <span class="sr">Search</span>
+                <input id="search" type="search" placeholder="Search offerings…">⌕
+            </label>
         </nav>
     </header>
+
     <main>
+        <!-- HERO SLIDER -->
         <section id="home" class="hero">
-            <article class="slide show"
-                style="background-image:linear-gradient(90deg,#17382cb8,#17382c25),url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1800&q=85')">
-                <div><b>FIND YOUR CENTRE</b>
+            <article class="slide show" style="background-image:linear-gradient(90deg,#17382cc9,#17382c30),url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1800&q=85')">
+                <div>
+                    <b>FIND YOUR CENTRE</b>
                     <h1>Move with<br><em>intention.</em></h1>
-                    <p>Thoughtful yoga classes, nurturing teachers, and a practice that meets you right where you are.
-                    </p><a class="btn light" href="#services">Explore programs →</a>
+                    <p>Thoughtful yoga classes, nurturing teachers, and a practice that meets you right where you are.</p>
+                    <div class="hero-actions">
+                        <a class="btn light" href="#services">Explore programs →</a>
+                        <a class="btn outline-light" href="#breathe">Try 1-min breathwork</a>
+                    </div>
                 </div>
             </article>
-            <article class="slide"
-                style="background-image:linear-gradient(90deg,#17382cb8,#17382c25),url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1800&q=85')">
-                <div><b>PRACTISE ANYWHERE</b>
+            <article class="slide" style="background-image:linear-gradient(90deg,#17382cc9,#17382c30),url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1800&q=85')">
+                <div>
+                    <b>PRACTISE ANYWHERE</b>
                     <h1>Make space<br>for <em>yourself.</em></h1>
-                    <p>Join live online sessions or visit our sunlit studio for a calmer, stronger everyday.</p><a
-                        class="btn light" href="#contact">Begin your journey →</a>
+                    <p>Join live online sessions or visit our sunlit studio for a calmer, stronger everyday.</p>
+                    <div class="hero-actions">
+                        <a class="btn light" href="#schedule">View weekly schedule →</a>
+                        <a class="btn outline-light" href="#contact">Book trial class</a>
+                    </div>
                 </div>
             </article>
-            <div class="slider"><button class="prev" aria-label="Previous slide">←</button><span><strong>01</strong> /
-                    02</span><button class="next" aria-label="Next slide">→</button></div>
+            <div class="slider">
+                <button class="prev" aria-label="Previous slide">←</button>
+                <span><strong>01</strong> / 02</span>
+                <button class="next" aria-label="Next slide">→</button>
+            </div>
         </section>
+
+        <!-- INTRO -->
         <section class="intro section">
-            <div><b>WELCOME TO SERENESPACE</b>
+            <div>
+                <b>WELCOME TO SERENESPACE</b>
                 <h2>A softer place to<br>grow <em>stronger.</em></h2>
             </div>
             <div>
-                <p>Yoga is more than a workout — it is an invitation to return to yourself. Our welcoming community
-                    offers intelligent movement, breathwork, and stillness for every level of experience.</p><a
-                    class="link" href="#about">Our story →</a>
+                <p>Yoga is more than a workout — it is an invitation to return to yourself. Our welcoming community offers intelligent movement, breathwork, and stillness for every level of experience.</p>
+                <a class="link" href="#about">Our story & teachers →</a>
             </div>
         </section>
+
+        <!-- PROGRAMS & FILTERING -->
         <section id="services" class="services section">
             <div class="heading">
-                <div><b>WAYS TO PRACTISE</b>
+                <div>
+                    <b>WAYS TO PRACTISE</b>
                     <h2>Find your <em>flow.</em></h2>
-                </div><a class="link" href="#contact">View full schedule →</a>
+                </div>
+                <div class="filters" role="group" aria-label="Filter programs">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="studio">Studio</button>
+                    <button class="filter-btn" data-filter="online">Online</button>
+                    <button class="filter-btn" data-filter="shop">Shop</button>
+                </div>
             </div>
+
             <p id="results" aria-live="polite"></p>
+
             <div class="cards">
-                <article class="card" data-search="gentle flow yoga beginner restorative studio class"><img
-                        src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80"
-                        alt="Woman in a seated yoga pose">
-                    <div><small>STUDIO CLASS</small>
+                <article class="card" data-category="studio" data-search="gentle flow yoga beginner restorative studio class">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" alt="Woman in a seated yoga pose">
+                    <div>
+                        <div class="card-meta"><small>STUDIO CLASS</small><span class="badge">Beginner</span></div>
                         <h3>Gentle Flow</h3>
-                        <p>A grounded, unhurried class to open the body and settle the mind.</p><strong>₹600 <i>/
-                                class</i></strong>
+                        <p>A grounded, unhurried class to open the body and settle the mind.</p>
+                        <div class="card-footer">
+                            <strong>₹600 <i>/ class</i></strong>
+                            <button class="book-btn" data-title="Gentle Flow" data-price="₹600 / class" data-level="All Levels · 60 Mins" data-desc="A slow-paced Hatha and restorative flow focusing on deep stretches, alignment, and nervous system relaxation.">Book / Info →</button>
+                        </div>
                     </div>
                 </article>
-                <article class="card" data-search="vinyasa yoga dynamic strength studio class flow"><img
-                        src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=800&q=80"
-                        alt="Yoga practitioner balancing">
-                    <div><small>STUDIO CLASS</small>
+
+                <article class="card" data-category="studio" data-search="vinyasa yoga dynamic strength studio class flow">
+                    <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=800&q=80" alt="Yoga practitioner balancing">
+                    <div>
+                        <div class="card-meta"><small>STUDIO CLASS</small><span class="badge">Intermediate</span></div>
                         <h3>Vinyasa Rhythm</h3>
-                        <p>Build heat and strength in a spirited, breath-led moving meditation.</p><strong>₹700 <i>/
-                                class</i></strong>
+                        <p>Build heat and strength in a spirited, breath-led moving meditation.</p>
+                        <div class="card-footer">
+                            <strong>₹700 <i>/ class</i></strong>
+                            <button class="book-btn" data-title="Vinyasa Rhythm" data-price="₹700 / class" data-level="Intermediate · 60 Mins" data-desc="Dynamic sequence linking breath with continuous movement to build core stability, stamina, and balance.">Book / Info →</button>
+                        </div>
                     </div>
                 </article>
-                <article class="card" data-search="online live yoga membership meditation home"><img
-                        src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80"
-                        alt="Yoga stretch in a bright room">
-                    <div><small>ONLINE</small>
+
+                <article class="card" data-category="online" data-search="online live yoga membership meditation home">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="Yoga stretch in a bright room">
+                    <div>
+                        <div class="card-meta"><small>ONLINE</small><span class="badge">Live + VOD</span></div>
                         <h3>Home Practice</h3>
-                        <p>Unlimited live-streamed classes plus an on-demand library at your pace.</p><strong>₹1,499
-                            <i>/ month</i></strong>
+                        <p>Unlimited live-streamed classes plus an on-demand library at your pace.</p>
+                        <div class="card-footer">
+                            <strong>₹1,499 <i>/ month</i></strong>
+                            <button class="book-btn" data-title="Home Practice Membership" data-price="₹1,499 / month" data-level="All Levels · Unlimited" data-desc="Access daily morning Zoom sessions and 120+ guided audio & video practices from anywhere.">Join Now →</button>
+                        </div>
                     </div>
                 </article>
-                <article class="card" data-search="yoga mat cork block merchandise prop shop"><img
-                        src="https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=800&q=80"
-                        alt="Yoga mat and blocks">
-                    <div><small>SHOP</small>
+
+                <article class="card" data-category="shop" data-search="yoga mat cork block merchandise prop shop">
+                    <img src="https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=800&q=80" alt="Yoga mat and blocks">
+                    <div>
+                        <div class="card-meta"><small>SHOP</small><span class="badge">Eco-Friendly</span></div>
                         <h3>Practice Essentials</h3>
-                        <p>Beautiful, durable cork blocks and non-slip mats for your daily ritual.</p><strong>From
-                            ₹850</strong>
+                        <p>Beautiful, durable cork blocks and non-slip mats for your daily ritual.</p>
+                        <div class="card-footer">
+                            <strong>From ₹850</strong>
+                            <button class="book-btn" data-title="Practice Essentials Kit" data-price="From ₹850" data-level="Natural Cork & Rubber" data-desc="Sustainably harvested Portuguese cork blocks and high-grip natural tree rubber mats available at studio pickup.">Reserve Kit →</button>
+                        </div>
                     </div>
                 </article>
             </div>
         </section>
-        <section id="about" class="about"><img
-                src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=1000&q=85"
-                alt="Yoga teacher sitting peacefully outdoors">
-            <div><b>OUR PHILOSOPHY</b>
-                <h2>Come as you are.<br>Leave more <em>yourself.</em></h2>
-                <p>Founded in 2016, SereneSpace began as a small circle of friends practising at sunrise. Today, it is a
-                    warm, inclusive home for mindful movement in all its forms.</p>
-                <p>Our teachers blend traditional wisdom with clear, contemporary instruction — so you can explore with
-                    confidence and curiosity.</p>
-                <div class="stats"><span><strong>8+</strong>Years of practice</span><span><strong>2.5k</strong>Happy
-                        members</span><span><strong>18</strong>Weekly classes</span></div><a class="btn"
-                    href="#contact">Meet our teachers →</a>
+
+        <!-- INTERACTIVE WEEKLY SCHEDULE -->
+        <section id="schedule" class="section schedule-section">
+            <div class="heading">
+                <div>
+                    <b>WEEKLY TIMETABLE</b>
+                    <h2>Studio <em>schedule.</em></h2>
+                </div>
+                <div class="day-tabs" role="tablist">
+                    <button class="day-tab active" data-day="mon-tue">Mon – Tue</button>
+                    <button class="day-tab" data-day="wed-thu">Wed – Thu</button>
+                    <button class="day-tab" data-day="fri-sat">Fri – Sat</button>
+                </div>
+            </div>
+
+            <div class="schedule-list" id="schedule-list"></div>
+        </section>
+
+        <!-- GUIDED BREATHWORK WIDGET -->
+        <section id="breathe" class="breathe-section section">
+            <div class="breathe-container">
+                <div>
+                    <b>MINDFUL PAUSE</b>
+                    <h2>Take a minute to <em>breathe.</em></h2>
+                    <p>Practice <strong>Box Breathing (4-4-4)</strong> right here to calm your nervous system before stepping onto the mat.</p>
+                    <div class="breathe-controls">
+                        <button id="breathe-toggle" class="btn">Start Session</button>
+                        <span id="breathe-cycles">Completed cycles: <strong>0</strong></span>
+                    </div>
+                </div>
+                <div class="breathe-visual">
+                    <div class="breathe-circle" id="breathe-circle">
+                        <span id="breathe-text">Ready</span>
+                        <small id="breathe-timer">4s</small>
+                    </div>
+                </div>
             </div>
         </section>
+
+        <!-- ABOUT & INSTRUCTORS -->
+        <section id="about" class="about">
+            <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=1000&q=85" alt="Yoga teacher sitting peacefully outdoors">
+            <div>
+                <b>OUR PHILOSOPHY</b>
+                <h2>Come as you are.<br>Leave more <em>yourself.</em></h2>
+                <p>Founded in 2026, SereneSpace began as a small circle of friends practising at sunrise. Today, it is a warm, inclusive home for mindful movement in all its forms.</p>
+                <p>Our teachers blend traditional wisdom with clear, contemporary instruction — so you can explore with confidence and curiosity.</p>
+                <div class="stats">
+                    <span><strong>100%</strong>Mindful focus</span>
+                    <span><strong>2.5k</strong>Happy members</span>
+                    <span><strong>18</strong>Weekly classes</span>
+                </div>
+                <div class="teachers-mini">
+                    <div><strong>Aarav Nair</strong><small>Hatha & Pranayama</small></div>
+                    <div><strong>Meera Rao</strong><small>Vinyasa & Yin</small></div>
+                    <div><strong>Kabir Sen</strong><small>Ashtanga & Mobility</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
         <section id="gallery" class="section gallery">
             <div class="heading">
-                <div><b>LIFE AT THE STUDIO</b>
+                <div>
+                    <b>LIFE AT THE STUDIO</b>
                     <h2>A glimpse of <em>stillness.</em></h2>
-                </div><small>Tap an image to expand</small>
+                </div>
+                <small>Tap an image to expand</small>
             </div>
-            <div class="grid"><button class="tall"><img
-                        src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1000&q=85"
-                        alt="Group yoga session"></button><button><img
-                        src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=800&q=85"
-                        alt="Yoga at sunset"></button><button class="wide"><img
-                        src="https://images.unsplash.com/photo-1588286840104-8957b019727f?auto=format&fit=crop&w=1000&q=85"
-                        alt="Peaceful yoga studio interior"></button><button><img
-                        src="https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?auto=format&fit=crop&w=800&q=85"
-                        alt="Yoga practitioner outdoors"></button></div>
+            <div class="grid">
+                <button class="tall" data-index="0"><img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1000&q=85" alt="Morning group yoga session"></button>
+                <button data-index="1"><img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=800&q=85" alt="Sunset outdoor meditation"></button>
+                <button class="wide" data-index="2"><img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?auto=format&fit=crop&w=1000&q=85" alt="Peaceful sunlit yoga studio interior"></button>
+                <button data-index="3"><img src="https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?auto=format&fit=crop&w=800&q=85" alt="Outdoor balance posture"></button>
+            </div>
         </section>
+
+        <!-- CONTACT -->
         <section id="contact" class="contact section">
-            <div><b>LET'S CONNECT</b>
+            <div>
+                <b>LET'S CONNECT</b>
                 <h2>Start where<br>you <em>are.</em></h2>
-                <p>Questions about a class or not sure what suits you? Send a note — we would love to help.</p>
-                <p class="details">✦ 22 Lake View Road, Bengaluru<br>✦ hello@serenespace.yoga<br>✦ +91 98765 43210</p>
+                <p>Questions about a class or not sure what suits you? Send a note — messages go straight to <strong>b251412@skit.ac.in</strong>.</p>
+                <p class="details">
+                    ✦ 22 Lake View Road, Bengaluru<br>
+                    ✦ b251412@skit.ac.in<br>
+                    ✦ +91 98765 43210
+                </p>
+                <div id="saved-bookings-box" class="saved-bookings" hidden>
+                    <b>YOUR RECENT BOOKINGS</b>
+                    <ul id="saved-bookings-list"></ul>
+                </div>
             </div>
-            <form id="form" novalidate><label>Name<input name="name" required minlength="2"
-                        placeholder="Your name"></label><label>Email<input name="email" type="email" required
-                        placeholder="you@example.com"></label><label>Subject<input name="subject" required minlength="3"
-                        placeholder="How can we help?"></label><label>Message<textarea name="message" required
-                        minlength="10" placeholder="Tell us a little more…"></textarea></label>
-                <p id="message" role="alert" aria-live="polite"></p><button class="btn" type="submit">Send message
-                    →</button>
+            <form id="form" novalidate>
+                <label>Name<input name="name" required minlength="2" placeholder="Your name"></label>
+                <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+                <label>Subject<input name="subject" required minlength="3" placeholder="How can we help?"></label>
+                <label>Message<textarea name="message" required minlength="10" placeholder="Tell us a little more…"></textarea></label>
+                <p id="message" role="alert" aria-live="polite"></p>
+                <button class="btn" type="submit">Send message →</button>
             </form>
         </section>
     </main>
+
     <footer>
-        <div><a class="logo" href="#home">◒ SereneSpace</a>
+        <div>
+            <a class="logo" href="#home">◒ SereneSpace</a>
             <p>Mindful movement for<br>an everyday well lived.</p>
         </div>
-        <div><a href="#about">About us</a><a href="#services">Programs</a><a href="#gallery">Gallery</a><a
-                href="#contact">Contact</a></div>
-        <div class="social"><a href="#">ig</a><a href="#">f</a><a href="#">▶</a></div><small>© 2026 SereneSpace Yoga.
-            All rights reserved.</small>
+        <div>
+            <a href="#services">Programs</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#breathe">Breathwork</a>
+            <a href="#about">About us</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+        <div class="social">
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="YouTube">▶</a>
+        </div>
+        <small>© 2026 SereneSpace Yoga. All rights reserved.</small>
     </footer>
-    <div id="lightbox" hidden><button aria-label="Close image">×</button><img alt=""></div>
+
+    <!-- LIGHTBOX WITH NAVIGATION -->
+    <div id="lightbox" hidden>
+        <button class="lb-close" aria-label="Close image">×</button>
+        <button class="lb-prev" aria-label="Previous image">‹</button>
+        <figure>
+            <img alt="">
+            <figcaption id="lb-caption"></figcaption>
+        </figure>
+        <button class="lb-next" aria-label="Next image">›</button>
+    </div>
+
+    <!-- BOOKING / DETAILS MODAL -->
+    <div id="booking-modal" class="modal" hidden>
+        <div class="modal-card">
+            <button class="modal-close" aria-label="Close modal">×</button>
+            <small id="modal-level"></small>
+            <h3 id="modal-title"></h3>
+            <p id="modal-desc"></p>
+            <p class="modal-price" id="modal-price"></p>
+            <form id="booking-form">
+                <label>Your Name<input type="text" id="book-name" required placeholder="Enter your name"></label>
+                <label>Preferred Slot
+                    <select id="book-slot">
+                        <option>Morning — 07:00 AM</option>
+                        <option>Mid-Morning — 10:30 AM</option>
+                        <option>Evening — 06:00 PM</option>
+                    </select>
+                </label>
+                <button type="submit" class="btn" style="width:100%">Confirm Reservation →</button>
+            </form>
+            <p id="booking-feedback" aria-live="polite"></p>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 
